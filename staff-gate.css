@@ -1,0 +1,15 @@
+
+/* ===== v2: tab, danh sách quản lý nhân sự ===== */
+#sg select{width:100%;font:inherit;font-size:.95rem;color:#f6ecda;background:#35241b;border:1.5px solid #5a4030;border-radius:10px;padding:12px 14px;outline:0}
+#sg .sg-tabs{display:flex;gap:4px;padding:4px;background:#35241b;border-radius:999px;margin:0 0 18px}
+#sg .sg-tabs button{flex:1;border:0;background:none;color:#c9b498;font-weight:700;font-size:.82rem;padding:9px 6px;border-radius:999px;cursor:pointer}
+#sg .sg-tabs button.on{background:#c4693a;color:#fff8ec}
+#sg .sg-h3{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#d9a35f;margin:18px 0 8px}
+#sg .sg-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+#sg .sg-list li{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:#35241b;border:1px solid #5a4030;border-radius:12px;padding:10px 12px}
+#sg .sg-list li.none{color:#a08a72;font-size:.85rem;justify-content:center}
+#sg .sg-list b{display:block;color:#f6ecda;font-size:.9rem}#sg .sg-list small{color:#c9b498;font-size:.74rem}
+#sg .sg-list .mb{display:flex;gap:6px;flex-wrap:wrap}
+#sg .sg-list button{border:1px solid #7b6552;background:none;color:#f4e6cf;border-radius:8px;padding:6px 10px;font-size:.74rem;font-weight:700;cursor:pointer}
+#sg .sg-list button.pri{background:#c4693a;border-color:#c4693a;color:#fff8ec}#sg .sg-list button.danger{border-color:#b4401e;color:#ff9d8f}
+#sg .tmpbox{display:block;padding:12px 14px;font-size:.85rem}#sg .tmpbox code{font:800 1.1rem monospace;color:#f0c88c;letter-spacing:.1em}
